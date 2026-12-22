@@ -1,0 +1,33 @@
+/* Sunset Slipstream page shell: the canvas is the whole game, letterboxed. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #14102b; }
+body {
+  display: grid;
+  place-items: center;
+  font-family: "Trebuchet MS", Verdana, Geneva, sans-serif;
+  overflow: hidden;
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #2a1a4a;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+#fallback {
+  position: absolute;
+  inset: auto 0 -2.2em 0;
+  margin: 0;
+  text-align: center;
+  color: #cfc6ff;
+  font-size: 14px;
+  display: none;
+}
+</style>
